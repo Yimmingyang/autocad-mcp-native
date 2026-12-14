@@ -1,6 +1,6 @@
 # AutoCAD MCP Native Bridge
 
-[![Node tests](https://github.com/yanmiong/autocad-mcp-native/actions/workflows/ci.yml/badge.svg)](https://github.com/yanmiong/autocad-mcp-native/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Node tests](https://github.com/Yimmingyang/autocad-mcp-native/actions/workflows/ci.yml/badge.svg)](https://github.com/Yimmingyang/autocad-mcp-native/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [中文](#中文) | [English](#english)
 
 ## 中文
@@ -34,12 +34,12 @@
 
 ### 快速安装
 
-从 [GitHub Releases](https://github.com/yanmiong/autocad-mcp-native/releases/latest) 下载 `AutoCadMcpInstaller.exe`，运行后选择 AutoCAD 版本和已检测的 AI 客户端，再点“安装/修复”。安装期间关闭 AutoCAD。安装器会备份旧插件和所选客户端配置，并只将本插件 bundle 子树追加到对应 AutoCAD 配置的 `TRUSTEDPATHS`（不关闭 `SECURELOAD`）。打开 AutoCAD 和所选 AI 客户端后点“测试 MCP 连接”；该检查分别报告 CAD 插件响应、MCP 工具清单能否发现和客户端配置是否写入。AI 客户端需重启/新建会话，实际工具可见性还应在客户端内核实。
+从 [GitHub Releases](https://github.com/Yimmingyang/autocad-mcp-native/releases/latest) 下载 `AutoCadMcpInstaller.exe`，运行后选择 AutoCAD 版本和已检测的 AI 客户端，再点“安装/修复”。安装期间关闭 AutoCAD。安装器会备份旧插件和所选客户端配置，并只将本插件 bundle 子树追加到对应 AutoCAD 配置的 `TRUSTEDPATHS`（不关闭 `SECURELOAD`）。打开 AutoCAD 和所选 AI 客户端后点“测试 MCP 连接”；该检查分别报告 CAD 插件响应、MCP 工具清单能否发现和客户端配置是否写入。AI 客户端需重启/新建会话，实际工具可见性还应在客户端内核实。
 
 手动运行 MCP 服务或开发服务端时，可以从源码安装：
 
 ```powershell
-git clone https://github.com/yanmiong/autocad-mcp-native.git
+git clone https://github.com/Yimmingyang/autocad-mcp-native.git
 cd autocad-mcp-native
 npm ci
 npm test
