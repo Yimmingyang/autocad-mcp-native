@@ -1,7 +1,7 @@
 # AutoCAD MCP Native Bridge
 
 [![Node tests](https://github.com/Yimmingyang/autocad-mcp-native/actions/workflows/ci.yml/badge.svg)](https://github.com/Yimmingyang/autocad-mcp-native/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[中文](#中文) | [English](#english)
+[中文](#中文) | [English](#english) | [安全策略 / Security](SECURITY.md)
 
 ## 中文
 
@@ -85,4 +85,3 @@ powershell -ExecutionPolicy Bypass -File .\scripts\Build-AutoCADPlugin.ps1 `
 AutoCAD MCP Native Bridge connects a Node.js MCP server to an in-process .NET plug-in in AutoCAD through a local Windows named pipe. It supports drawing inspection and native editing operations for MCP clients.
 
 **Host integration verified so far: AutoCAD 2025 / R25.0 on Windows x64.** The installer compiles against the selected installation's API and runtime; other supported year/runtime combinations still require host load and pipe-connection tests. Do not manually load a prebuilt DLL into a different release. See the Chinese installation guide and [`docs/API.md`](docs/API.md). Licensed under MIT.
-

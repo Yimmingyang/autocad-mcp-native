@@ -16,3 +16,8 @@ config.toml
 installer/bin/
 installer/obj/
 installer/publish/
+
+*.pfx
+*.p12
+*.key
+*.pem
